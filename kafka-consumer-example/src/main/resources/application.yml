@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: kafka-consumer-example
+  kafka:
+    producer:
+      bootstrap-servers: localhost:9092
+      group-id : "order-consumer-group"
+server:
+  port: 9292
